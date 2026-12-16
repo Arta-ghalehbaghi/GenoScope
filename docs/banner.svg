@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<title>GenoScope | GC content across 94 orchid sequences</title>
+<rect width="1200" height="300" rx="18" fill="#061c2c"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#eefaff">
+<text x="54" y="67" font-size="18" letter-spacing="3" fill="#54e8d2">PYTHON  /  BIOINFORMATICS</text>
+<text x="48" y="161" font-size="82" font-weight="bold">GenoScope</text>
+<text x="54" y="220" font-size="25">DNA composition and six-frame scans</text>
+<text x="620" y="62" font-size="19">GC by record  /  94 orchid sequences</text>
+<path d="M673 204h477" stroke="#264253"/><text x="620" y="210" font-size="16" fill="#b4cad8">45%</text>
+<path d="M673 164h477" stroke="#264253"/><text x="620" y="170" font-size="16" fill="#b4cad8">50%</text>
+<path d="M673 124h477" stroke="#264253"/><text x="620" y="130" font-size="16" fill="#b4cad8">55%</text>
+<path d="M673 84h477" stroke="#264253"/><text x="620" y="90" font-size="16" fill="#b4cad8">60%</text>
+<circle cx="678" cy="87.2" r="2.6" fill="#54e8d2"/>
+<circle cx="683" cy="176.2" r="2.6" fill="#54e8d2"/>
+<circle cx="688" cy="107.3" r="2.6" fill="#54e8d2"/>
+<circle cx="693" cy="183.4" r="2.6" fill="#54e8d2"/>
+<circle cx="698" cy="180.9" r="2.6" fill="#54e8d2"/>
+<circle cx="703" cy="158.4" r="2.6" fill="#54e8d2"/>
+<circle cx="708" cy="160.7" r="2.6" fill="#54e8d2"/>
+<circle cx="713" cy="160.6" r="2.6" fill="#54e8d2"/>
+<circle cx="718" cy="181.9" r="2.6" fill="#ffbd60"/>
+<circle cx="723" cy="161.2" r="2.6" fill="#54e8d2"/>
+<circle cx="728" cy="165.1" r="2.6" fill="#54e8d2"/>
+<circle cx="733" cy="171.7" r="2.6" fill="#54e8d2"/>
+<circle cx="738" cy="167.7" r="2.6" fill="#54e8d2"/>
+<circle cx="743" cy="171.4" r="2.6" fill="#54e8d2"/>
+<circle cx="748" cy="151.8" r="2.6" fill="#54e8d2"/>
+<circle cx="753" cy="166.1" r="2.6" fill="#54e8d2"/>
+<circle cx="758" cy="170.6" r="2.6" fill="#54e8d2"/>
+<circle cx="763" cy="134.2" r="2.6" fill="#54e8d2"/>
+<circle cx="768" cy="115.8" r="2.6" fill="#54e8d2"/>
+<circle cx="773" cy="116.6" r="2.6" fill="#54e8d2"/>
+<circle cx="778" cy="114.7" r="2.6" fill="#54e8d2"/>
+<circle cx="783" cy="114.1" r="2.6" fill="#54e8d2"/>
+<circle cx="788" cy="107.5" r="2.6" fill="#54e8d2"/>
+<circle cx="793" cy="119.7" r="2.6" fill="#54e8d2"/>
+<circle cx="798" cy="109.5" r="2.6" fill="#54e8d2"/>
+<circle cx="803" cy="113.2" r="2.6" fill="#54e8d2"/>
+<circle cx="808" cy="116.1" r="2.6" fill="#54e8d2"/>
+<circle cx="813" cy="118.4" r="2.6" fill="#54e8d2"/>
+<circle cx="818" cy="122.5" r="2.6" fill="#54e8d2"/>
+<circle cx="823" cy="113.9" r="2.6" fill="#54e8d2"/>
+<circle cx="828" cy="112.7" r="2.6" fill="#54e8d2"/>
+<circle cx="833" cy="112.0" r="2.6" fill="#54e8d2"/>
+<circle cx="838" cy="106.1" r="2.6" fill="#54e8d2"/>
+<circle cx="843" cy="151.9" r="2.6" fill="#54e8d2"/>
+<circle cx="848" cy="153.3" r="2.6" fill="#54e8d2"/>
+<circle cx="853" cy="143.7" r="2.6" fill="#54e8d2"/>
+<circle cx="858" cy="149.5" r="2.6" fill="#54e8d2"/>
+<circle cx="863" cy="139.2" r="2.6" fill="#54e8d2"/>
+<circle cx="868" cy="164.0" r="2.6" fill="#54e8d2"/>
+<circle cx="873" cy="154.5" r="2.6" fill="#54e8d2"/>
+<circle cx="878" cy="159.2" r="2.6" fill="#54e8d2"/>
+<circle cx="883" cy="161.3" r="2.6" fill="#54e8d2"/>
+<circle cx="888" cy="153.0" r="2.6" fill="#54e8d2"/>
+<circle cx="893" cy="154.3" r="2.6" fill="#54e8d2"/>
+<circle cx="898" cy="152.5" r="2.6" fill="#54e8d2"/>
+<circle cx="903" cy="155.3" r="2.6" fill="#54e8d2"/>
+<circle cx="908" cy="155.8" r="2.6" fill="#54e8d2"/>
+<circle cx="913" cy="158.0" r="2.6" fill="#54e8d2"/>
+<circle cx="918" cy="157.3" r="2.6" fill="#54e8d2"/>
+<circle cx="923" cy="165.1" r="2.6" fill="#54e8d2"/>
+<circle cx="928" cy="145.5" r="2.6" fill="#ffbd60"/>
+<circle cx="933" cy="162.6" r="2.6" fill="#54e8d2"/>
+<circle cx="938" cy="163.3" r="2.6" fill="#54e8d2"/>
+<circle cx="943" cy="157.1" r="2.6" fill="#54e8d2"/>
+<circle cx="948" cy="155.2" r="2.6" fill="#54e8d2"/>
+<circle cx="953" cy="151.7" r="2.6" fill="#54e8d2"/>
+<circle cx="958" cy="159.9" r="2.6" fill="#54e8d2"/>
+<circle cx="963" cy="164.0" r="2.6" fill="#ffbd60"/>
+<circle cx="968" cy="158.0" r="2.6" fill="#54e8d2"/>
+<circle cx="973" cy="156.3" r="2.6" fill="#54e8d2"/>
+<circle cx="978" cy="168.9" r="2.6" fill="#54e8d2"/>
+<circle cx="983" cy="164.0" r="2.6" fill="#54e8d2"/>
+<circle cx="988" cy="173.8" r="2.6" fill="#54e8d2"/>
+<circle cx="993" cy="170.7" r="2.6" fill="#54e8d2"/>
+<circle cx="998" cy="164.0" r="2.6" fill="#54e8d2"/>
+<circle cx="1003" cy="157.4" r="2.6" fill="#54e8d2"/>
+<circle cx="1008" cy="157.1" r="2.6" fill="#54e8d2"/>
+<circle cx="1013" cy="168.6" r="2.6" fill="#54e8d2"/>
+<circle cx="1018" cy="161.3" r="2.6" fill="#54e8d2"/>
+<circle cx="1023" cy="154.2" r="2.6" fill="#54e8d2"/>
+<circle cx="1028" cy="159.8" r="2.6" fill="#ffbd60"/>
+<circle cx="1033" cy="160.7" r="2.6" fill="#54e8d2"/>
+<circle cx="1038" cy="158.1" r="2.6" fill="#54e8d2"/>
+<circle cx="1043" cy="160.8" r="2.6" fill="#54e8d2"/>
+<circle cx="1048" cy="155.3" r="2.6" fill="#54e8d2"/>
+<circle cx="1053" cy="160.2" r="2.6" fill="#54e8d2"/>
+<circle cx="1058" cy="159.7" r="2.6" fill="#54e8d2"/>
+<circle cx="1063" cy="169.9" r="2.6" fill="#54e8d2"/>
+<circle cx="1068" cy="158.2" r="2.6" fill="#ffbd60"/>
+<circle cx="1073" cy="160.2" r="2.6" fill="#54e8d2"/>
+<circle cx="1078" cy="168.8" r="2.6" fill="#54e8d2"/>
+<circle cx="1083" cy="157.4" r="2.6" fill="#54e8d2"/>
+<circle cx="1088" cy="159.5" r="2.6" fill="#54e8d2"/>
+<circle cx="1093" cy="164.0" r="2.6" fill="#54e8d2"/>
+<circle cx="1098" cy="159.7" r="2.6" fill="#ffbd60"/>
+<circle cx="1103" cy="152.5" r="2.6" fill="#54e8d2"/>
+<circle cx="1108" cy="162.9" r="2.6" fill="#54e8d2"/>
+<circle cx="1113" cy="157.8" r="2.6" fill="#54e8d2"/>
+<circle cx="1118" cy="174.5" r="2.6" fill="#54e8d2"/>
+<circle cx="1123" cy="156.1" r="2.6" fill="#ffbd60"/>
+<circle cx="1128" cy="157.9" r="2.6" fill="#54e8d2"/>
+<circle cx="1133" cy="156.6" r="2.6" fill="#54e8d2"/>
+<circle cx="1138" cy="165.1" r="2.6" fill="#54e8d2"/>
+<circle cx="1143" cy="164.0" r="2.6" fill="#54e8d2"/>
+<text x="674" y="250" font-size="17" fill="#ffbd60">Gold marks records with ambiguous bases</text></g></svg>
