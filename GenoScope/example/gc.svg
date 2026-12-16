@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<rect width="900" height="420" fill="#061c2c"/>
+<g fill="white" font-family="sans-serif">
+<text x="40" y="46" font-size="24">GenoScope  /  GC content by record</text>
+<text x="20" y="355.0">0%</text><path d="M75 350.0h790" stroke="#2d495e"/>
+<text x="20" y="303.0">20%</text><path d="M75 298.0h790" stroke="#2d495e"/>
+<text x="20" y="251.0">40%</text><path d="M75 246.0h790" stroke="#2d495e"/>
+<text x="20" y="199.0">60%</text><path d="M75 194.0h790" stroke="#2d495e"/>
+<text x="20" y="147.0">80%</text><path d="M75 142.0h790" stroke="#2d495e"/>
+<text x="20" y="95.0">100%</text><path d="M75 90.0h790" stroke="#2d495e"/>
+<circle cx="79.20212765957447" cy="195.053" r="4" fill="#54e8d2"><title>Record 1, 59.595%</title></circle>
+<circle cx="87.6063829787234" cy="223.97019999999998" r="4" fill="#54e8d2"><title>Record 2, 48.473%</title></circle>
+<circle cx="96.01063829787233" cy="201.5764" r="4" fill="#54e8d2"><title>Record 3, 57.086%</title></circle>
+<circle cx="104.41489361702128" cy="226.2894" r="4" fill="#54e8d2"><title>Record 4, 47.581%</title></circle>
+<circle cx="112.81914893617022" cy="225.499" r="4" fill="#54e8d2"><title>Record 5, 47.885%</title></circle>
+<circle cx="121.22340425531914" cy="218.1904" r="4" fill="#54e8d2"><title>Record 6, 50.696%</title></circle>
+<circle cx="129.62765957446808" cy="218.9314" r="4" fill="#54e8d2"><title>Record 7, 50.411%</title></circle>
+<circle cx="138.03191489361703" cy="218.89239999999998" r="4" fill="#54e8d2"><title>Record 8, 50.426%</title></circle>
+<circle cx="146.43617021276594" cy="225.80579999999998" r="4" fill="#ffbd60"><title>Record 9, 47.767%</title></circle>
+<circle cx="154.8404255319149" cy="219.0822" r="4" fill="#54e8d2"><title>Record 10, 50.353%</title></circle>
+<circle cx="163.24468085106383" cy="220.3718" r="4" fill="#54e8d2"><title>Record 11, 49.857%</title></circle>
+<circle cx="171.64893617021278" cy="222.50639999999999" r="4" fill="#54e8d2"><title>Record 12, 49.036%</title></circle>
+<circle cx="180.05319148936172" cy="221.209" r="4" fill="#54e8d2"><title>Record 13, 49.535%</title></circle>
+<circle cx="188.45744680851064" cy="222.418" r="4" fill="#54e8d2"><title>Record 14, 49.07%</title></circle>
+<circle cx="196.86170212765956" cy="216.04799999999997" r="4" fill="#54e8d2"><title>Record 15, 51.52%</title></circle>
+<circle cx="205.2659574468085" cy="220.6916" r="4" fill="#54e8d2"><title>Record 16, 49.734%</title></circle>
+<circle cx="213.67021276595744" cy="222.1476" r="4" fill="#54e8d2"><title>Record 17, 49.174%</title></circle>
+<circle cx="222.0744680851064" cy="210.315" r="4" fill="#54e8d2"><title>Record 18, 53.725%</title></circle>
+<circle cx="230.4787234042553" cy="204.33239999999998" r="4" fill="#54e8d2"><title>Record 19, 56.026%</title></circle>
+<circle cx="238.88297872340425" cy="204.582" r="4" fill="#54e8d2"><title>Record 20, 55.93%</title></circle>
+<circle cx="247.2872340425532" cy="203.9632" r="4" fill="#54e8d2"><title>Record 21, 56.168%</title></circle>
+<circle cx="255.69148936170214" cy="203.7708" r="4" fill="#54e8d2"><title>Record 22, 56.242%</title></circle>
+<circle cx="264.09574468085106" cy="201.6258" r="4" fill="#54e8d2"><title>Record 23, 57.067%</title></circle>
+<circle cx="272.5" cy="205.596" r="4" fill="#54e8d2"><title>Record 24, 55.54%</title></circle>
+<circle cx="280.90425531914894" cy="202.281" r="4" fill="#54e8d2"><title>Record 25, 56.815%</title></circle>
+<circle cx="289.3085106382979" cy="203.4874" r="4" fill="#54e8d2"><title>Record 26, 56.351%</title></circle>
+<circle cx="297.7127659574468" cy="204.4442" r="4" fill="#54e8d2"><title>Record 27, 55.983%</title></circle>
+<circle cx="306.1170212765958" cy="205.1904" r="4" fill="#54e8d2"><title>Record 28, 55.696%</title></circle>
+<circle cx="314.52127659574467" cy="206.52679999999998" r="4" fill="#54e8d2"><title>Record 29, 55.182%</title></circle>
+<circle cx="322.9255319148936" cy="203.7266" r="4" fill="#54e8d2"><title>Record 30, 56.259%</title></circle>
+<circle cx="331.32978723404256" cy="203.3418" r="4" fill="#54e8d2"><title>Record 31, 56.407%</title></circle>
+<circle cx="339.7340425531915" cy="203.1156" r="4" fill="#54e8d2"><title>Record 32, 56.494%</title></circle>
+<circle cx="348.13829787234044" cy="201.1864" r="4" fill="#54e8d2"><title>Record 33, 57.236%</title></circle>
+<circle cx="356.5425531914894" cy="216.061" r="4" fill="#54e8d2"><title>Record 34, 51.515%</title></circle>
+<circle cx="364.9468085106383" cy="216.5342" r="4" fill="#54e8d2"><title>Record 35, 51.333%</title></circle>
+<circle cx="373.3510638297872" cy="213.40120000000002" r="4" fill="#54e8d2"><title>Record 36, 52.538%</title></circle>
+<circle cx="381.75531914893617" cy="215.2966" r="4" fill="#54e8d2"><title>Record 37, 51.809%</title></circle>
+<circle cx="390.1595744680851" cy="211.927" r="4" fill="#54e8d2"><title>Record 38, 53.105%</title></circle>
+<circle cx="398.56382978723406" cy="220.0" r="4" fill="#54e8d2"><title>Record 39, 50.0%</title></circle>
+<circle cx="406.968085106383" cy="216.9268" r="4" fill="#54e8d2"><title>Record 40, 51.182%</title></circle>
+<circle cx="415.3723404255319" cy="218.4244" r="4" fill="#54e8d2"><title>Record 41, 50.606%</title></circle>
+<circle cx="423.77659574468083" cy="219.1186" r="4" fill="#54e8d2"><title>Record 42, 50.339%</title></circle>
+<circle cx="432.1808510638298" cy="216.42759999999998" r="4" fill="#54e8d2"><title>Record 43, 51.374%</title></circle>
+<circle cx="440.5851063829787" cy="216.83839999999998" r="4" fill="#54e8d2"><title>Record 44, 51.216%</title></circle>
+<circle cx="448.98936170212767" cy="216.2638" r="4" fill="#54e8d2"><title>Record 45, 51.437%</title></circle>
+<circle cx="457.3936170212766" cy="217.1582" r="4" fill="#54e8d2"><title>Record 46, 51.093%</title></circle>
+<circle cx="465.79787234042556" cy="217.33239999999998" r="4" fill="#54e8d2"><title>Record 47, 51.026%</title></circle>
+<circle cx="474.20212765957444" cy="218.0552" r="4" fill="#54e8d2"><title>Record 48, 50.748%</title></circle>
+<circle cx="482.6063829787234" cy="217.8342" r="4" fill="#54e8d2"><title>Record 49, 50.833%</title></circle>
+<circle cx="491.01063829787233" cy="220.351" r="4" fill="#54e8d2"><title>Record 50, 49.865%</title></circle>
+<circle cx="499.4148936170213" cy="213.9862" r="4" fill="#ffbd60"><title>Record 51, 52.313%</title></circle>
+<circle cx="507.8191489361702" cy="219.54500000000002" r="4" fill="#54e8d2"><title>Record 52, 50.175%</title></circle>
+<circle cx="516.2234042553191" cy="219.779" r="4" fill="#54e8d2"><title>Record 53, 50.085%</title></circle>
+<circle cx="524.6276595744681" cy="217.77179999999998" r="4" fill="#54e8d2"><title>Record 54, 50.857%</title></circle>
+<circle cx="533.031914893617" cy="217.13739999999999" r="4" fill="#54e8d2"><title>Record 55, 51.101%</title></circle>
+<circle cx="541.436170212766" cy="216.00639999999999" r="4" fill="#54e8d2"><title>Record 56, 51.536%</title></circle>
+<circle cx="549.8404255319149" cy="218.6818" r="4" fill="#54e8d2"><title>Record 57, 50.507%</title></circle>
+<circle cx="558.2446808510638" cy="220.0" r="4" fill="#ffbd60"><title>Record 58, 50.0%</title></circle>
+<circle cx="566.6489361702128" cy="218.04999999999998" r="4" fill="#54e8d2"><title>Record 59, 50.75%</title></circle>
+<circle cx="575.0531914893618" cy="217.5092" r="4" fill="#54e8d2"><title>Record 60, 50.958%</title></circle>
+<circle cx="583.4574468085107" cy="221.58859999999999" r="4" fill="#54e8d2"><title>Record 61, 49.389%</title></circle>
+<circle cx="591.8617021276596" cy="220.0" r="4" fill="#54e8d2"><title>Record 62, 50.0%</title></circle>
+<circle cx="600.2659574468086" cy="223.172" r="4" fill="#54e8d2"><title>Record 63, 48.78%</title></circle>
+<circle cx="608.6702127659574" cy="222.18919999999997" r="4" fill="#54e8d2"><title>Record 64, 49.158%</title></circle>
+<circle cx="617.0744680851063" cy="220.0" r="4" fill="#54e8d2"><title>Record 65, 50.0%</title></circle>
+<circle cx="625.4787234042553" cy="217.8628" r="4" fill="#54e8d2"><title>Record 66, 50.822%</title></circle>
+<circle cx="633.8829787234042" cy="217.7692" r="4" fill="#54e8d2"><title>Record 67, 50.858%</title></circle>
+<circle cx="642.2872340425532" cy="221.482" r="4" fill="#54e8d2"><title>Record 68, 49.43%</title></circle>
+<circle cx="650.6914893617021" cy="219.11339999999998" r="4" fill="#54e8d2"><title>Record 69, 50.341%</title></circle>
+<circle cx="659.0957446808511" cy="216.828" r="4" fill="#54e8d2"><title>Record 70, 51.22%</title></circle>
+<circle cx="667.5" cy="218.61939999999998" r="4" fill="#ffbd60"><title>Record 71, 50.531%</title></circle>
+<circle cx="675.9042553191489" cy="218.934" r="4" fill="#54e8d2"><title>Record 72, 50.41%</title></circle>
+<circle cx="684.3085106382979" cy="218.0812" r="4" fill="#54e8d2"><title>Record 73, 50.738%</title></circle>
+<circle cx="692.7127659574468" cy="218.9522" r="4" fill="#54e8d2"><title>Record 74, 50.403%</title></circle>
+<circle cx="701.1170212765958" cy="217.18159999999997" r="4" fill="#54e8d2"><title>Record 75, 51.084%</title></circle>
+<circle cx="709.5212765957447" cy="218.76760000000002" r="4" fill="#54e8d2"><title>Record 76, 50.474%</title></circle>
+<circle cx="717.9255319148937" cy="218.5934" r="4" fill="#54e8d2"><title>Record 77, 50.541%</title></circle>
+<circle cx="726.3297872340426" cy="221.9188" r="4" fill="#54e8d2"><title>Record 78, 49.262%</title></circle>
+<circle cx="734.7340425531914" cy="218.128" r="4" fill="#ffbd60"><title>Record 79, 50.72%</title></circle>
+<circle cx="743.1382978723404" cy="218.778" r="4" fill="#54e8d2"><title>Record 80, 50.47%</title></circle>
+<circle cx="751.5425531914893" cy="221.5756" r="4" fill="#54e8d2"><title>Record 81, 49.394%</title></circle>
+<circle cx="759.9468085106383" cy="217.8628" r="4" fill="#54e8d2"><title>Record 82, 50.822%</title></circle>
+<circle cx="768.3510638297872" cy="218.5258" r="4" fill="#54e8d2"><title>Record 83, 50.567%</title></circle>
+<circle cx="776.7553191489362" cy="220.0" r="4" fill="#54e8d2"><title>Record 84, 50.0%</title></circle>
+<circle cx="785.1595744680851" cy="218.5934" r="4" fill="#ffbd60"><title>Record 85, 50.541%</title></circle>
+<circle cx="793.563829787234" cy="216.2534" r="4" fill="#54e8d2"><title>Record 86, 51.441%</title></circle>
+<circle cx="801.968085106383" cy="219.636" r="4" fill="#54e8d2"><title>Record 87, 50.14%</title></circle>
+<circle cx="810.3723404255319" cy="218.0006" r="4" fill="#54e8d2"><title>Record 88, 50.769%</title></circle>
+<circle cx="818.7765957446809" cy="223.4008" r="4" fill="#54e8d2"><title>Record 89, 48.692%</title></circle>
+<circle cx="827.1808510638298" cy="217.4416" r="4" fill="#ffbd60"><title>Record 90, 50.984%</title></circle>
+<circle cx="835.5851063829788" cy="218.0162" r="4" fill="#54e8d2"><title>Record 91, 50.763%</title></circle>
+<circle cx="843.9893617021277" cy="217.595" r="4" fill="#54e8d2"><title>Record 92, 50.925%</title></circle>
+<circle cx="852.3936170212766" cy="220.3484" r="4" fill="#54e8d2"><title>Record 93, 49.866%</title></circle>
+<circle cx="860.7978723404256" cy="220.0" r="4" fill="#54e8d2"><title>Record 94, 50.0%</title></circle>
+<text x="75" y="393">Input order (left to right)     •     Gold indicates ambiguous bases     •     Undefined GC omitted</text></g></svg>

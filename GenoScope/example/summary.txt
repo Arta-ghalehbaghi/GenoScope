@@ -1,0 +1,16 @@
+SHA256 ea19b38ca97622a601f281439c87ba3edad1f060d9bee05bc0c66536acb6ae09
+Records 94
+Records with ambiguity 7
+Pooled GC (%) 51.58
+nt 67518
+ambiguous 541
+A 15221
+C 16228
+G 18319
+T 17209
+plus1 258
+plus2 238
+plus3 302
+minus1 315
+minus2 339
+minus3 342
