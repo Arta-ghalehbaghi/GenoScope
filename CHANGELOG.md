@@ -2,7 +2,7 @@
 
 ## v1.0.0
 
-First public release candidate for profiling small multi-FASTA datasets.
+First public release for profiling small multi-FASTA datasets.
 
 - Inspect per-record base counts, ambiguity and pooled GC.
 - Count complete start-to-stop spans in six reading frames.
